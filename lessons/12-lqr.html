@@ -167,6 +167,8 @@ jupyter lab ch12_lqr.ipynb</code></pre><p>也可以下载后直接用 VS Code �
 <p>r 大 → 舍不得用力 → K 小、回得慢；q 大 → 很在乎偏离 → K 大、回得快但用力猛（真机上会撞到力矩饱和，第 1 章）。</p>
 <p><strong>LQR 和 RL 的分工</strong>：LQR 要模型已知、而且只在平衡点附近有效（离开太远线性化就不准）；RL 不要模型，能处理接触、大幅动作、非线性，但要大量样本。MPC（第 14 章）是中间路线：每一刻都在当前状态附近重新线性化、重新解一个小优化。</p>
 <p><strong>一句话</strong>：q 管「在乎偏离」，r 管「舍不得用力」；LQR 只在平衡点附近、模型已知时好用。</p>
+<p><img alt="LQR：q 管“在乎偏离”，r 管“舍不得用力”" src="../figures/12-lqr-qr.png" />
+<em>图 12-1 · 三组 q、r 下 LQR 把 x 拉回 0 的过程</em></p>
 <h3 id="lqr">动画演示：LQR 把不稳定系统拉回来</h3>
 <p><img alt="LQR：调 q 和 r 看增益和回归速度" src="../animations/12-lqr.gif" /></p>
 <p>可交互版：<a href="../animations/12-lqr.html">animations/12-lqr.html</a>（滑块：q、r、系统系数 a）。</p>

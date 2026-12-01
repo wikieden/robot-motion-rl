@@ -159,6 +159,8 @@ jupyter lab ch18_deploy.ipynb</code></pre><p>也可以下载后直接用 VS Code
 <p>用这些数据拟合线性修正 <span class="arithmatex">\(\Delta a = c_1 a + c_0\)</span>：最小二乘得 <span class="arithmatex">\(\Delta a = -0.2a - 0.05\)</span>。验证：a = 1 时仿真执行 1 − 0.25 = 0.75，走 0.75，和真机一样。</p>
 <p>和第 4 章 DR 的区别：DR 让策略在一堆「可能的物理」上都还行（偏保守，ASAP 原文 L85 提到 DR 容易让策略过于保守）；ASAP 用真机数据把仿真<strong>对齐</strong>到真实的那一个物理上，再在上面练。</p>
 <p><strong>一句话</strong>：学 Δa 让仿真「手感」等于真机，在对齐后的仿真里微调，部署时去掉 Δa。</p>
+<p><img alt="ASAP：学一个动作修正量 Δa，让仿真的“手感”等于真机" src="../figures/18-deploy-asap.png" />
+<em>图 18-1 · 仿真、真机和加上 Δa 后的仿真：同一个动作走多远</em></p>
 <h3 id="sim2sim-2026-11-20">第四步：sim2sim 与上机检查清单（2026-11-20）</h3>
 <p><strong>类比：新车上路前先在另一个试车场跑一圈。</strong></p>
 <p>训练用的仿真器（MuJoCo Warp、Isaac Gym）为了快会做一些近似。上真机前，先把策略放进<strong>另一个</strong>更精确的仿真器（比如 CPU 版 MuJoCo）跑一遍：如果换个仿真器就摔，真机几乎肯定也摔。SuperMimic 附录 F.1（L961）评测时也用了「确定性物理、不加随机化」的统一设置，把策略和训练时的随机性分开看。</p>

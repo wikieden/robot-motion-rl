@@ -163,6 +163,8 @@ jupyter lab ch06_grpo_credit.ipynb</code></pre><p>也可以下载后直接用 VS
 </table>
 <p>时域越长，GRPO 的惩罚摊得越薄：一条 500 步的动作，踩错那一步只分到 1/500。</p>
 <p><strong>一句话</strong>：critic 让「哪一步之后局面变坏」看得出来，惩罚就能落在那一步。</p>
+<p><img alt="同一条坏轨迹，惩罚落在哪一步" src="../figures/06-grpo-credit-credit.png" />
+<em>图 6-1 · 同一条坏轨迹：GRPO 每步都扣，PPO + GAE 只扣踩错的那一步</em></p>
 <h3 id="grpo-2026-11-20">第四步：实证与 GRPO 在机器人里的位置（2026-11-20）</h3>
 <ul>
 <li><strong>Learning Without Critics?（2511.03527）</strong>：在 HalfCheetah、Humanoid 等环境上，各种去 critic 的方法（包括 GRPO）除 CartPole 外都明显落后 PPO。不过它的「组」是同一批里不同环境的轨迹，起点不同，不满足第一步的前提①。</li>

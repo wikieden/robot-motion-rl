@@ -164,6 +164,8 @@ jupyter lab ch08_two_gradients.ipynb</code></pre><p>也可以下载后直接用 
 </ul>
 <p>SuperMimic 的机制消融（L440–L442、图 5b）把这一点放在真实问题上：<strong>在同一个 world model 里</strong>跑 PPO（PPO-WM），SuperMimic 达到 PPO-WM 的最好回报只用了约 <strong>1/64</strong> 的想象步数。模型一样、仿真速度一样，差别只在梯度类型。</p>
 <p><strong>一句话</strong>：解析梯度方差小得多，同一个模型里比 PPO 省约 64 倍样本。</p>
+<p><img alt="同一个梯度，两种估计：重复 2000 次看散布（真值 4）" src="../figures/08-two-gradients-spread.png" />
+<em>图 8-1 · 似然比梯度和解析梯度重复 2000 次的均值与标准差</em></p>
 <h3 id="vs">动画演示：采样梯度 vs 解析梯度</h3>
 <p><img alt="PPO 的采样梯度 vs SuperMimic 的解析梯度" src="../animations/08-score-vs-pathwise.gif" /></p>
 <p>可交互版：<a href="../animations/08-score-vs-pathwise.html">animations/08-score-vs-pathwise.html</a>（滑块：左边采样数 N、探索噪声 σ、右边 world model 偏差）。</p>

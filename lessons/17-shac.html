@@ -141,6 +141,8 @@ jupyter lab ch17_shac.ipynb</code></pre><p>也可以下载后直接用 VS Code �
 </ul>
 <p>SuperMimic 原文明说它的「critic 自举的短视野目标」是受 SHAC 启发的（L149–L150），区别在两处（第 10 章 L297–L300 附近）：用生存权重代替硬终止；critic 不用目标网络。</p>
 <p><strong>一句话</strong>：SHAC = 可微仿真 + 32 步窗口 BPTT + critic；SuperMimic 继承了这个结构。</p>
+<p><img alt="SHAC：长轨迹切成短窗口，窗口内 BPTT，窗口末尾接 critic" src="../figures/17-shac-windows.png" />
+<em>图 17-1 · SHAC 把长轨迹切成短窗口，窗口内 BPTT，窗口末尾接 critic</em></p>
 <h3 id="shac-vs-supermimic2026-11-20">第四步：SHAC vs SuperMimic：梯度从哪来（2026-11-20）</h3>
 <table>
 <thead>

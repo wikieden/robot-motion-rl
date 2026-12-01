@@ -136,6 +136,8 @@ jupyter lab ch07_scaling_cost.ipynb</code></pre><p>也可以下载后直接用 V
 </table>
 <p>GPU-h 比 = 21504 / 3 ≈ <strong>7168 倍</strong>（论文写「超过 1000×」，保守说法）；墙钟比 = 168 / 3 = <strong>56 倍</strong>（论文写「超过 50×」）。3 小时的那个点，SuperMimic 在同一套 12.9 万条动作上的归一化回报已经超过 SONIC 公开的 checkpoint，失败动作数 25 对 179。</p>
 <p><strong>一句话</strong>：两万多 GPU 时 vs 3 GPU 时，差七千倍。</p>
+<p><img alt="训练成本：SONIC 两万多 GPU 时，SuperMimic 3 GPU 时" src="../figures/07-scaling-cost-gpuh.png" />
+<em>图 7-1 · SONIC 和 SuperMimic 的训练 GPU 时，以及差距怎么拆</em></p>
 <h3 id="2026-11-20_1">第三步：这个比较公平吗（2026-11-20）</h3>
 <p>论文自己在「Compute accounting」（L329–L337）里列了两处不对等，都对 SuperMimic 有利：</p>
 <table>

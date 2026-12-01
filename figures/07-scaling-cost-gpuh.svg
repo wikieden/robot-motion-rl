@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">训练成本：SONIC 两万多 GPU 时，SuperMimic 3 GPU 时</text>
+<text x="16.0" y="320.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">SONIC 128 卡 × 168 小时 = 21504；SuperMimic 1 卡 × 3 小时。差 7168 倍；扣掉 2.31 倍数据和最多 5.5 倍硬件，仍剩约 564 倍。</text>
+<line x1="220.0" y1="60.0" x2="220.0" y2="170.0" stroke="#f0f1f3" stroke-width="1"/>
+<text x="220.0" y="185.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<line x1="332.0" y1="60.0" x2="332.0" y2="170.0" stroke="#f0f1f3" stroke-width="1"/>
+<text x="332.0" y="185.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">10</text>
+<line x1="444.0" y1="60.0" x2="444.0" y2="170.0" stroke="#f0f1f3" stroke-width="1"/>
+<text x="444.0" y="185.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">100</text>
+<line x1="556.0" y1="60.0" x2="556.0" y2="170.0" stroke="#f0f1f3" stroke-width="1"/>
+<text x="556.0" y="185.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">1000</text>
+<line x1="668.0" y1="60.0" x2="668.0" y2="170.0" stroke="#f0f1f3" stroke-width="1"/>
+<text x="668.0" y="185.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">10000</text>
+<line x1="780.0" y1="60.0" x2="780.0" y2="170.0" stroke="#f0f1f3" stroke-width="1"/>
+<text x="780.0" y="185.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">100000</text>
+<line x1="220.0" y1="170.0" x2="780.0" y2="170.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="220.0" y1="60.0" x2="220.0" y2="170.0" stroke="#1f2937" stroke-width="1.3"/>
+<text x="500.0" y="202.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="middle" font-weight="normal">GPU 时（对数）</text>
+<rect x="220.0" y="68.2" width="485.2" height="35.8" rx="3" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="212.0" y="90.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="normal">SONIC（PPO）</text>
+<text x="711.2" y="90.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="start" font-weight="bold">21504</text>
+<rect x="220.0" y="123.2" width="53.4" height="35.8" rx="3" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="212.0" y="145.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="normal">SuperMimic</text>
+<text x="279.4" y="145.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="start" font-weight="bold">3</text>
+<rect x="120.0" y="240.0" width="160.0" height="38.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.25"/>
+<text x="200.0" y="263.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">总差距 7168×</text>
+<rect x="290.0" y="240.0" width="160.0" height="38.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.25"/>
+<text x="370.0" y="263.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">= 数据 2.31×</text>
+<rect x="460.0" y="240.0" width="160.0" height="38.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.25"/>
+<text x="540.0" y="263.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">× 硬件 ≤ 5.5×</text>
+<rect x="630.0" y="240.0" width="160.0" height="38.0" rx="4" fill="#dc2626" stroke="none" stroke-width="1.4" opacity="0.25"/>
+<text x="710.0" y="263.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">× 剩下 ≈ 564×</text>
+</svg>

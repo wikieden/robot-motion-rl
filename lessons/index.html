@@ -73,7 +73,7 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 <blockquote>
 <p>在线阅读：<a href="https://wikieden.github.io/robot-motion-rl/">https://wikieden.github.io/robot-motion-rl/</a> · 全部讲义书：<a href="https://wikieden.github.io/ai-books/">https://wikieden.github.io/ai-books/</a><br />
 英文名 RL for Robot Motion Control。《从零学强化学习》的续篇。<br />
-18 章（第一部分 11 章 + 第二部分 7 章）· 18 个动画（GIF + 可交互页面）· 36 张复习卡片 · 覆盖 SuperMimic（arXiv 2610.28480）全文，legged_gym、DeepMimic、BeyondMimic、SONIC、GRPO 相关论文的运控主线，以及 Underactuated Robotics 的 LQR / 人形 / 轨迹优化、凸 MPC + WBIC、MPPI、AMP、SHAC、ASAP</p>
+18 章（第一部分 11 章 + 第二部分 7 章）· 18 个动画（GIF + 可交互页面）· 18 张静态图 · 36 张复习卡片 · 覆盖 SuperMimic（arXiv 2610.28480）全文，legged_gym、DeepMimic、BeyondMimic、SONIC、GRPO 相关论文的运控主线，以及 Underactuated Robotics 的 LQR / 人形 / 轨迹优化、凸 MPC + WBIC、MPPI、AMP、SHAC、ASAP</p>
 </blockquote>
 <h2 id="_2">这本书讲什么</h2>
 <p>从「策略到底输出什么」讲起：运控的三层和 PD 目标接口，把模仿人类动作写成 MDP，PPO 在几千个并行机器人上的配方，仿真到真机，动作模仿的采样技巧；再看清两件事：GRPO 为什么不适合底层运控，PPO 为什么「动作越多越要堆算力」；最后用两种梯度、可微 world model、BPTT + critic 三章，一步步拼出 SuperMimic：1 张 GPU 训 3 小时，超过 128 张 GPU 训 7 天的跟踪器。第二部分（第 12–18 章）补上两样东西：经典控制这条路（LQR、线性倒立摆与 ZMP、凸 MPC + WBC、iLQR 与 MPPI），作为理解「学习在省什么」的参照；以及学习路线的三块拼图（AMP 风格奖励、SHAC 可微仿真、上真机）。</p>
@@ -86,6 +86,7 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 <ul>
 <li><strong>一次一小步</strong>：每个概念按「白话类比 → 公式（每个符号说清楚怎么读）→ 小数字亲手算一遍」讲。</li>
 <li><strong>每章一个动画</strong>：PD 跟踪、奖励核、高斯比率、域随机化、重置分布、信用分配、算力账、两种梯度、world model 滚动、BPTT 视野、三步循环、LQR、倒立摆与捕获点、滚动优化、MPPI、AMP、接触导数、动作修正量，都能播放、单步、拖滑块。</li>
+<li><strong>关键步骤配静态图</strong>：18 张图嵌在讲解里（图 N-1），数字取自 <code>solutions/chapter-code/</code>：低增益 PD 的稳态误差、奖励核、PPO 批量账、域随机化、按回报重置、信用分配、GPU 时、两种梯度的散布、生存权重、雅可比连乘、SuperMimic 循环、LQR 的 q 和 r、倒立摆发散、凸 MPC、iLQR vs MPPI、AMP 判别器、SHAC 窗口、ASAP 动作修正。</li>
 <li><strong>对照原文</strong>：讲到论文的地方标本地文本行号（如 SuperMimic L278–L281），论文文本在 <code>cs285-deep-rl/materials/text/papers/</code>。</li>
 <li><strong>算账不含糊</strong>：SuperMimic「省 1000 倍」怎么算、哪里不公平、扣掉后还剩多少（第 7 章）；玩具例子出了和讲义说法矛盾的数，就改例子，不改结论。</li>
 <li><strong>术语不设门槛</strong>：缩写第一次出现就给英文全称并逐词解释，全书缩写见 <a href="../lessons/appendix-glossary.html">缩写与术语表</a>。</li>

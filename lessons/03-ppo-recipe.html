@@ -187,6 +187,8 @@ jupyter lab ch03_ppo_recipe.ipynb</code></pre><p>也可以下载后直接用 VS 
 <p>legged_gym 发现 mini-batch 要比常规建议大得多，「几万」才好（L152–L154）。BeyondMimic 的表几乎一样（24 步、5 epochs、4 mini-batch、ε = 0.2、熵系数 0.005）。</p>
 <p>为什么 on-policy 的 PPO 在机器人上反而最流行？采样在 GPU 上几乎免费，PPO 样本效率低的缺点被并行抵消了；它稳、好调、对超参不敏感。legged_gym 用 4096 只机器狗，不到 <strong>20 分钟</strong>、1500 次更新训出能在崎岖地形上走的四足策略（L340–L341）。</p>
 <p><strong>一句话</strong>：4096 × 24 一批、切 4 份、看 5 遍、每轮 20 步梯度；并行把 PPO 的低样本效率抵消掉了。</p>
+<p><img alt="一次迭代：4096 个环境 × 24 步，切 4 份、看 5 遍" src="../figures/03-ppo-recipe-batch.png" />
+<em>图 3-1 · 一次迭代 98304 个样本切成 4 个 mini-batch，看 5 遍，共 20 步梯度</em></p>
 <h3 id="kl-2026-11-20">第四步：按 KL 自动调学习率（2026-11-20）</h3>
 <p><strong>类比：开车看转速表。</strong> 转速太高就松油门，太低就踩一点，保持在一个舒服的区间。</p>
 <p>每次更新后算新旧策略的 KL（第 23 章第三步：两个分布差多远），目标 <span class="arithmatex">\(KL^* = 0.01\)</span>。legged_gym Algorithm 1（L672–L680）：</p>

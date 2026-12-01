@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">SHAC：长轨迹切成短窗口，窗口内 BPTT，窗口末尾接 critic</text>
+<text x="16.0" y="290.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">SHAC 论文 H = 1000 步、窗口 h = 32，切成 32 段左右。窗口短，梯度连乘不爆；窗口外的回报由 critic 估。SuperMimic 继承了这个结构。</text>
+<rect x="62.0" y="100.0" width="91.5" height="44.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.25"/>
+<text x="108.8" y="127.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">BPTT</text>
+<circle cx="153.5" cy="122.0" r="7" fill="#ea580c" stroke="#fff" stroke-width="1.4"/>
+<rect x="159.5" y="100.0" width="91.5" height="44.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.3"/>
+<text x="206.2" y="127.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">BPTT</text>
+<circle cx="251.0" cy="122.0" r="7" fill="#ea580c" stroke="#fff" stroke-width="1.4"/>
+<rect x="257.0" y="100.0" width="91.5" height="44.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.25"/>
+<text x="303.8" y="127.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">BPTT</text>
+<circle cx="348.5" cy="122.0" r="7" fill="#ea580c" stroke="#fff" stroke-width="1.4"/>
+<rect x="354.5" y="100.0" width="91.5" height="44.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.3"/>
+<text x="401.2" y="127.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">BPTT</text>
+<circle cx="446.0" cy="122.0" r="7" fill="#ea580c" stroke="#fff" stroke-width="1.4"/>
+<rect x="452.0" y="100.0" width="91.5" height="44.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.25"/>
+<text x="498.8" y="127.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">BPTT</text>
+<circle cx="543.5" cy="122.0" r="7" fill="#ea580c" stroke="#fff" stroke-width="1.4"/>
+<rect x="549.5" y="100.0" width="91.5" height="44.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.3"/>
+<text x="596.2" y="127.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">BPTT</text>
+<circle cx="641.0" cy="122.0" r="7" fill="#ea580c" stroke="#fff" stroke-width="1.4"/>
+<rect x="647.0" y="100.0" width="91.5" height="44.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.25"/>
+<text x="693.8" y="127.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">BPTT</text>
+<circle cx="738.5" cy="122.0" r="7" fill="#ea580c" stroke="#fff" stroke-width="1.4"/>
+<rect x="744.5" y="100.0" width="91.5" height="44.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.3"/>
+<text x="791.2" y="127.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">BPTT</text>
+<circle cx="836.0" cy="122.0" r="7" fill="#ea580c" stroke="#fff" stroke-width="1.4"/>
+<text x="836.0" y="168.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#ea580c" text-anchor="end" font-weight="normal">● critic V(s) 接上窗口外的回报</text>
+<text x="60.0" y="88.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="start" font-weight="bold">一局 H 步 → 每 h 步一个窗口</text>
+<text x="60.0" y="220.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">窗口内：对仿真器精确求导（接触要平滑）</text>
+<text x="60.0" y="242.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">窗口间：梯度不再往前传，靠 critic 衔接</text>
+</svg>

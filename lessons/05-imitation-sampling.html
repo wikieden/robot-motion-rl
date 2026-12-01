@@ -163,6 +163,8 @@ jupyter lab ch05_imitation_sampling.ipynb</code></pre><p>也可以下载后直�
 </table>
 <p>温度 25 很大，softmax 几乎全押在最差的那一段；50% 的均匀部分保证其他段不会被饿死（各 0.1）。</p>
 <p><strong>一句话</strong>：一半均匀保底、四成押最差的段、一成照顾学会过的难段。</p>
+<p><img alt="按回报重置：哪一段学得最差，就多从哪一段开局" src="../figures/05-imitation-sampling-reset.png" />
+<em>图 5-1 · 5 段动作各自学得多好，以及按回报重置后从每段开局的概率</em></p>
 <h3 id="_2">动画演示：重置分布跟着回报变</h3>
 <p><img alt="按回报重置：难段多练，学会后回落" src="../animations/05-reset-sampling.gif" /></p>
 <p>可交互版：<a href="../animations/05-reset-sampling.html">animations/05-reset-sampling.html</a>（滑块：温度、均匀部分比例）。</p>

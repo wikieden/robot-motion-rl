@@ -111,6 +111,8 @@ jupyter lab ch11_supermimic.ipynb</code></pre><p>也可以下载后直接用 VS 
 </table>
 <p>三步一起转，模型和策略一起进步（L214–L216）。关键一句（L214）：<strong>旧策略采的数据对拟合模型一直有效</strong>，因为物理不依赖是谁采的数据。这让 SuperMimic 天然能复用旧数据（Dyna 风格），而 PPO 的数据用一轮就作废（《从零学强化学习》第 23 章）。</p>
 <p><strong>一句话</strong>：上路、更新感觉、脑中演练，三件事每轮都做。</p>
+<p><img alt="SuperMimic 每轮三件事：上路、更新感觉、脑中演练" src="../figures/11-supermimic-loop.png" />
+<em>图 11-1 · SuperMimic 的三步循环和每轮的计算量</em></p>
 <h3 id="2026-11-20_1">第二步：一次迭代的账（2026-11-20）</h3>
 <p>超参来自表 A.5（单卡）：</p>
 <table>

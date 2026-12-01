@@ -172,6 +172,8 @@ jupyter lab ch09_world_model.ipynb</code></pre><p>也可以下载后直接用 VS
 </table>
 <p>每步奖励都是 1 时，前三步的加权回报 = 1 + 1 + 0.9 = <strong>2.9</strong>。策略稍微改一下动作，d̂ 平滑地变，c 和回报也平滑地变，梯度就能告诉它「这样改会不会更容易摔」。</p>
 <p><strong>一句话</strong>：终止概率连乘成生存权重，摔倒从开关变成旋钮，就能求导了。</p>
+<p><img alt="生存权重：把“摔没摔”从开关变成可以求导的旋钮" src="../figures/09-world-model-survival.png" />
+<em>图 9-1 · 终止概率连乘成生存权重 c</em></p>
 <h3 id="_2">动画演示：误差在想象里怎么滚大</h3>
 <p><img alt="模型自己滚：误差随步数累积，8 步窗口训练后纠偏" src="../animations/09-wm-rollout.gif" /></p>
 <p>可交互版：<a href="../animations/09-wm-rollout.html">animations/09-wm-rollout.html</a>（滑块：模型系数误差、窗口长度 k）。</p>

@@ -111,6 +111,8 @@ jupyter lab ch10_bptt_critic.ipynb</code></pre><p>也可以下载后直接用 VS
 </table>
 <p>稍大于 1 就<strong>爆炸</strong>，稍小于 1 就<strong>消失</strong>。接触动力学（脚着地、离地）让这些导数忽大忽小，视野越长越难用。SHAC 专门分析过这种「长视野时优化地形变得崎岖」的现象（§3.2，L224）。</p>
 <p><strong>一句话</strong>：BPTT 的梯度是 H 个导数连乘，H 一长就爆炸或消失。</p>
+<p><img alt="BPTT 的梯度是 H 个导数连乘：a = 1.1 会爆，a = 0.9 会消失" src="../figures/10-bptt-critic-jacobian.png" />
+<em>图 10-1 · a = 1.1 和 0.9 时 aᴴ 随视野 H 的变化（对数）</em></p>
 <h3 id="2-h-critic-2026-11-20">第二步：式 2：想象 H 步 + critic 估计后面（2026-11-20）</h3>
 <p><strong>类比：下棋只算 3 步，第 3 步之后的局面靠「感觉」（局面评估）打分。</strong></p>
 <p>SuperMimic 的策略目标（式 2，L272）：</p>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">生存权重：把“摔没摔”从开关变成可以求导的旋钮</text>
+<text x="16.0" y="310.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">模型预测每步的终止概率 d̂ = 0、0.1、0.5，连乘得生存权重 c = 1、1、0.9、0.45。每步奖励 1 时，加权回报 = 1 + 1 + 0.9 = 2.9。</text>
+<rect x="130.0" y="80.0" width="90.0" height="150.0" rx="3" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.8"/>
+<text x="175.0" y="74.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">c₀ = 1</text>
+<text x="175.0" y="252.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">第 0 步</text>
+<rect x="310.0" y="80.0" width="90.0" height="150.0" rx="3" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.8"/>
+<text x="355.0" y="74.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">c₁ = 1</text>
+<text x="355.0" y="252.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">第 1 步</text>
+<line x1="225.0" y1="160.0" x2="302.0" y2="160.0" stroke="#ea580c" stroke-width="1.6"/>
+<polygon points="302.0,160.0 294.1,164.2 294.1,155.8" fill="#ea580c" stroke="#ea580c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="229.5" y="143.5" width="68.0" height="16.5" rx="3" fill="#ffffff" stroke="none" stroke-width="1.4" opacity="0.9"/>
+<text x="263.5" y="155.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#ea580c" text-anchor="middle" font-weight="normal">× (1 − 0)</text>
+<rect x="490.0" y="95.0" width="90.0" height="135.0" rx="3" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.75"/>
+<text x="535.0" y="89.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">c₂ = 0.9</text>
+<text x="535.0" y="252.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">第 2 步</text>
+<line x1="405.0" y1="160.0" x2="482.0" y2="160.0" stroke="#ea580c" stroke-width="1.6"/>
+<polygon points="482.0,160.0 474.1,164.2 474.1,155.8" fill="#ea580c" stroke="#ea580c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="402.8" y="143.5" width="81.4" height="16.5" rx="3" fill="#ffffff" stroke="none" stroke-width="1.4" opacity="0.9"/>
+<text x="443.5" y="155.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#ea580c" text-anchor="middle" font-weight="normal">× (1 − 0.1)</text>
+<rect x="670.0" y="162.5" width="90.0" height="67.5" rx="3" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.525"/>
+<text x="715.0" y="156.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">c₃ = 0.45</text>
+<text x="715.0" y="252.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">第 3 步</text>
+<line x1="585.0" y1="160.0" x2="662.0" y2="160.0" stroke="#ea580c" stroke-width="1.6"/>
+<polygon points="662.0,160.0 654.1,164.2 654.1,155.8" fill="#ea580c" stroke="#ea580c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="582.8" y="143.5" width="81.4" height="16.5" rx="3" fill="#ffffff" stroke="none" stroke-width="1.4" opacity="0.9"/>
+<text x="623.5" y="155.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#ea580c" text-anchor="middle" font-weight="normal">× (1 − 0.5)</text>
+<line x1="110.0" y1="230.0" x2="820.0" y2="230.0" stroke="#1f2937" stroke-width="1.2"/>
+</svg>

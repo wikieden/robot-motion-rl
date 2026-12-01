@@ -181,6 +181,8 @@ jupyter lab ch01_layers_pd.ipynb</code></pre><p>也可以下载后直接用 VS C
 <p>SuperMimic 原文（L694–L695）沿用 BeyondMimic 的写法：动作映射成设定值 <span class="arithmatex">\(q^{sp} = \alpha\,a_t + q^0\)</span>（<span class="arithmatex">\(q^0\)</span> 是默认姿态，α 是缩放），并说低 PD 增益让这个设定值成了 "a proxy for joint torque"（关节力矩的代理）。</p>
 <p><strong>为什么故意调低？</strong> 低增益让关节「软」：落地冲击时不会硬顶，接触更平顺，仿真和真机的差别也小（硬弹簧对建模误差很敏感）。代价是策略要自己学会「多给一点」去抵消负载，这正好是 RL 擅长的。</p>
 <p><strong>一句话</strong>：低增益时目标角 ≈ 力矩旋钮，策略学的是「给多大劲」，不是「去哪」。</p>
+<p><img alt="负载 4 N·m、目标角 0.5：低增益停不到目标" src="../figures/01-layers-pd-lowgain.png" />
+<em>图 1-1 · 负载 4 N·m 时 Kp = 40 和 200 的关节角：低增益停在 0.4，离目标差 0.1</em></p>
 <h3 id="pd">动画演示：低增益 PD 跟踪阶梯目标</h3>
 <p><img alt="PD 跟踪：50 Hz 阶梯目标、1 kHz 力矩" src="../animations/01-pd-layers.gif" /></p>
 <p>可交互版：<a href="../animations/01-pd-layers.html">animations/01-pd-layers.html</a>（滑块：Kp、Kd、负载。要能拖滑块需用本地服务打开，见 <a href="../animations/index.html">animations/README.md</a>）。</p>

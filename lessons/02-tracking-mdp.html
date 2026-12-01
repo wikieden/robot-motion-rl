@@ -211,6 +211,8 @@ jupyter lab ch02_tracking_mdp.ipynb</code></pre><p>也可以下载后直接用 V
 <li>乘 dt：r = (4.193 − 0.005) × 0.02 ≈ <strong>0.0838</strong></li>
 </ul>
 <p><strong>一句话</strong>：每项误差进一个 exp 核拿 0 到 1 分，加权求和、减掉正则、乘 dt。</p>
+<p><img alt="跟踪奖励核 exp(−e² / σ²)：位置项 σ = 0.3 m" src="../figures/02-tracking-mdp-kernel.png" />
+<em>图 2-1 · 位置项的奖励核 exp(−e²/σ²)，σ = 0.3 m</em></p>
 <h3 id="2026-11-20_2">第四步：终止：什么时候算「摔了」（2026-11-20）</h3>
 <p><strong>类比：跳舞跳到一半摔在地上，这一曲就不算了。</strong></p>
 <p>SuperMimic 的终止条件（原文 L704–L708）：根部高度偏离参考超过 0.25 m，或倾斜误差超过 0.8。倾斜误差 = 参考和机器人骨盆坐标系里「重力方向 z 分量」之差的绝对值。参考直立时，机器人倾斜 θ 度，误差 = |1 − cos θ|：</p>

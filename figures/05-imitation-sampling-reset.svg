@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">按回报重置：哪一段学得最差，就多从哪一段开局</text>
+<text x="16.0" y="320.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">5 段的 G / G_max = 0.9、0.9、0.2、0.8、0.9。一半均匀保底，四成按 softmax(−25·G / G_max) 押给最差的第 3 段，再加一成照顾难段。</text>
+<rect x="140.0" y="82.0" width="50.0" height="108.0" rx="3" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.75"/>
+<text x="165.0" y="76.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="normal">0.9</text>
+<rect x="196.0" y="172.0" width="50.0" height="18.0" rx="3" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="221.0" y="166.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="normal">0.1</text>
+<text x="193.0" y="212.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">第 1 段</text>
+<rect x="280.0" y="82.0" width="50.0" height="108.0" rx="3" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.75"/>
+<text x="305.0" y="76.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="normal">0.9</text>
+<rect x="336.0" y="172.0" width="50.0" height="18.0" rx="3" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="361.0" y="166.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="normal">0.1</text>
+<text x="333.0" y="212.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">第 2 段</text>
+<rect x="420.0" y="166.0" width="50.0" height="24.0" rx="3" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.75"/>
+<text x="445.0" y="160.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="normal">0.2</text>
+<rect x="476.0" y="82.0" width="50.0" height="108.0" rx="3" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="501.0" y="76.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="normal">0.6</text>
+<text x="473.0" y="212.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">第 3 段</text>
+<rect x="560.0" y="94.0" width="50.0" height="96.0" rx="3" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.75"/>
+<text x="585.0" y="88.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="normal">0.8</text>
+<rect x="616.0" y="172.0" width="50.0" height="18.0" rx="3" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="641.0" y="166.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="normal">0.1</text>
+<text x="613.0" y="212.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">第 4 段</text>
+<rect x="700.0" y="82.0" width="50.0" height="108.0" rx="3" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.75"/>
+<text x="725.0" y="76.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="normal">0.9</text>
+<rect x="756.0" y="172.0" width="50.0" height="18.0" rx="3" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="781.0" y="166.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="normal">0.1</text>
+<text x="753.0" y="212.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">第 5 段</text>
+<line x1="120.0" y1="190.0" x2="820.0" y2="190.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="150.0" y1="256.0" x2="172.0" y2="256.0" stroke="#16a34a" stroke-width="2.5"/>
+<text x="178.0" y="260.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="start" font-weight="normal">这段学得多好：G / G_max</text>
+<line x1="450.0" y1="256.0" x2="472.0" y2="256.0" stroke="#ea580c" stroke-width="2.5"/>
+<text x="478.0" y="260.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="start" font-weight="normal">从这段开局的概率</text>
+</svg>

@@ -150,6 +150,8 @@ jupyter lab ch15_ilqr_mppi.ipynb</code></pre><p>也可以下载后直接用 VS C
 <p>λ 小 → 几乎只听最好的那条；λ 大 → 大家平均。这个 exp 加权和第 5 章的 softmax 是同一个东西，背后是重要性采样（原文 §C，L343）。</p>
 <p>同一个甩摆问题（64 条、σ = 1、λ = 1），每轮代价：296.1 → 101.7 → 56.1 → 41.3 → … → <strong>25.0</strong>（8 轮）。比 iLQR 慢，也没到 23.73，但<strong>完全不用导数</strong>，而且 64 条可以在 GPU 上同时滚。</p>
 <p><strong>一句话</strong>：MPPI = 撒随机序列 + exp(−代价/λ) 加权平均，不要导数，好并行。</p>
+<p><img alt="把摆甩到 π：iLQR 用导数两三步收敛，MPPI 靠撒点慢慢逼近" src="../figures/15-ilqr-mppi-cost.png" />
+<em>图 15-1 · 同一个摆，iLQR 和 MPPI 每轮迭代后的总代价</em></p>
 <h3 id="vs-2026-11-20">第四步：放回全书：在线优化 vs 离线策略（2026-11-20）</h3>
 <table>
 <thead>

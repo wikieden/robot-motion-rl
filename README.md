@@ -4,7 +4,7 @@
 
 > 在线阅读：<https://wikieden.github.io/robot-motion-rl/> · 全部讲义书：<https://wikieden.github.io/ai-books/>
 > 英文名 RL for Robot Motion Control。《从零学强化学习》的续篇。
-> 18 章（第一部分 11 章 + 第二部分 7 章）· 18 个动画（GIF + 可交互页面）· 36 张复习卡片 · 覆盖 SuperMimic（arXiv 2610.28480）全文，legged_gym、DeepMimic、BeyondMimic、SONIC、GRPO 相关论文的运控主线，以及 Underactuated Robotics 的 LQR / 人形 / 轨迹优化、凸 MPC + WBIC、MPPI、AMP、SHAC、ASAP
+> 18 章（第一部分 11 章 + 第二部分 7 章）· 18 个动画（GIF + 可交互页面）· 18 张静态图 · 36 张复习卡片 · 覆盖 SuperMimic（arXiv 2610.28480）全文，legged_gym、DeepMimic、BeyondMimic、SONIC、GRPO 相关论文的运控主线，以及 Underactuated Robotics 的 LQR / 人形 / 轨迹优化、凸 MPC + WBIC、MPPI、AMP、SHAC、ASAP
 
 ## 这本书讲什么
 
@@ -18,6 +18,7 @@
 
 - **一次一小步**：每个概念按「白话类比 → 公式（每个符号说清楚怎么读）→ 小数字亲手算一遍」讲。
 - **每章一个动画**：PD 跟踪、奖励核、高斯比率、域随机化、重置分布、信用分配、算力账、两种梯度、world model 滚动、BPTT 视野、三步循环、LQR、倒立摆与捕获点、滚动优化、MPPI、AMP、接触导数、动作修正量，都能播放、单步、拖滑块。
+- **关键步骤配静态图**：18 张图嵌在讲解里（图 N-1），数字取自 `solutions/chapter-code/`：低增益 PD 的稳态误差、奖励核、PPO 批量账、域随机化、按回报重置、信用分配、GPU 时、两种梯度的散布、生存权重、雅可比连乘、SuperMimic 循环、LQR 的 q 和 r、倒立摆发散、凸 MPC、iLQR vs MPPI、AMP 判别器、SHAC 窗口、ASAP 动作修正。
 - **对照原文**：讲到论文的地方标本地文本行号（如 SuperMimic L278–L281），论文文本在 `cs285-deep-rl/materials/text/papers/`。
 - **算账不含糊**：SuperMimic「省 1000 倍」怎么算、哪里不公平、扣掉后还剩多少（第 7 章）；玩具例子出了和讲义说法矛盾的数，就改例子，不改结论。
 - **术语不设门槛**：缩写第一次出现就给英文全称并逐词解释，全书缩写见 [缩写与术语表](https://wikieden.github.io/robot-motion-rl/lessons/appendix-glossary.html)。

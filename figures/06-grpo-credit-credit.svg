@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">同一条坏轨迹，惩罚落在哪一步</text>
+<text x="16.0" y="320.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">轨迹 A 第 2 步踩错，之后才摔。GRPO 只知道“这条比组平均差”，3 步都扣 −1.732；PPO + GAE 的 critic 把 −3 全部落在第 2 步。</text>
+<text x="70.0" y="74.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">GRPO：整条共享一个优势</text>
+<rect x="300.0" y="90.0" width="110.0" height="38.1" rx="3" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.8"/>
+<text x="355.0" y="144.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="normal">-1.732</text>
+<text x="355.0" y="82.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal">第 1 步</text>
+<rect x="460.0" y="90.0" width="110.0" height="38.1" rx="3" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.8"/>
+<text x="515.0" y="144.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="normal">-1.732</text>
+<text x="515.0" y="82.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#dc2626" text-anchor="middle" font-weight="normal">第 2 步（踩错）</text>
+<rect x="620.0" y="90.0" width="110.0" height="38.1" rx="3" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.8"/>
+<text x="675.0" y="144.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="normal">-1.732</text>
+<text x="675.0" y="82.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal">第 3 步</text>
+<text x="70.0" y="194.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">PPO + GAE：逐步优势</text>
+<rect x="300.0" y="210.0" width="110.0" height="2.0" rx="3" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.8"/>
+<text x="355.0" y="228.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<text x="355.0" y="202.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal">第 1 步</text>
+<rect x="460.0" y="210.0" width="110.0" height="66.0" rx="3" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.8"/>
+<text x="515.0" y="292.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">-3</text>
+<text x="515.0" y="202.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#dc2626" text-anchor="middle" font-weight="normal">第 2 步（踩错）</text>
+<rect x="620.0" y="210.0" width="110.0" height="2.0" rx="3" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.8"/>
+<text x="675.0" y="228.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<text x="675.0" y="202.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal">第 3 步</text>
+</svg>
