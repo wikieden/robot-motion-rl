@@ -1,6 +1,22 @@
 <!doctype html>
 <html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>第 7 章 · 规模化的代价：动作越多，PPO 越要堆算力 · 机器人运控与强化学习</title>
+<meta name="description" content="从一条动作到十几万条动作，现在的方法怎么扩？SONIC 花了多少算力？为什么说 PPO 路线「扩数据就是扩算力」？SuperMimic 的「省 1000 倍」是怎么算出来的，公平吗？">
+<link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/lessons/07-scaling-cost.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="第 7 章 · 规模化的代价：动作越多，PPO 越要堆算力 · 机器人运控与强化学习">
+<meta property="og:description" content="从一条动作到十几万条动作，现在的方法怎么扩？SONIC 花了多少算力？为什么说 PPO 路线「扩数据就是扩算力」？SuperMimic 的「省 1000 倍」是怎么算出来的，公平吗？">
+<meta property="og:url" content="https://wikieden.github.io/robot-motion-rl/lessons/07-scaling-cost.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="第 7 章 · 规模化的代价：动作越多，PPO 越要堆算力 · 机器人运控与强化学习">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta name="twitter:title" content="第 7 章 · 规模化的代价：动作越多，PPO 越要堆算力 · 机器人运控与强化学习">
+<meta name="twitter:description" content="从一条动作到十几万条动作，现在的方法怎么扩？SONIC 花了多少算力？为什么说 PPO 路线「扩数据就是扩算力」？SuperMimic 的「省 1000 倍」是怎么算出来的，公平吗？">
 <script>(function(){try{var d=document.documentElement,t=localStorage.getItem("ab-theme"),f=localStorage.getItem("ab-fs");if(t)d.dataset.theme=t;if(f)d.dataset.fs=f}catch(e){}})();</script>
 <style>:root{--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",sans-serif;--serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;--mono:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace}
 :root{--bg:#f7f5ef;--fg:#1c1b19;--mute:#6b665c;--line:#e2dccf;--card:#fffdf8;--acc:#a8432a;--acc2:#2b5f8a;--code:#efebe1;--quote:#f1ece0;--fs:16px}
