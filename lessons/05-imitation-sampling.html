@@ -224,6 +224,9 @@ jupyter lab ch05_imitation_sampling.ipynb</code></pre><p>也可以下载后直�
 </table>
 <p>温度 25 很大，softmax 几乎全押在最差的那一段；50% 的均匀部分保证其他段不会被饿死（各 0.1）。</p>
 <p><strong>一句话</strong>：一半均匀保底、四成押最差的段、一成照顾学会过的难段。</p>
+<blockquote>
+<p>两个开源实现的采样器在模型接线图的数据管线里：<a href="https://wikieden.github.io/ai-books/io-board/?m=beyondmimic&amp;n=d_samp">BeyondMimic 的自适应采样</a>、<a href="https://wikieden.github.io/ai-books/io-board/?m=sonic&amp;n=d_samp">SONIC 的自适应采样</a>，参数对过官方代码，可以和上面的公式对照。</p>
+</blockquote>
 <p><img alt="按回报重置：哪一段学得最差，就多从哪一段开局" src="../figures/05-imitation-sampling-reset.png" />
 <em>图 5-1 · 5 段动作各自学得多好，以及按回报重置后从每段开局的概率</em></p>
 <h3 id="_2">动画演示：重置分布跟着回报变</h3>

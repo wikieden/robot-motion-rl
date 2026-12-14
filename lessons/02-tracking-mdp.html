@@ -183,6 +183,9 @@ jupyter lab ch02_tracking_mdp.ipynb</code></pre><p>也可以下载后直接用 V
 <p>每帧 29 + 29 + 3 + 3 + 29 = <strong>93</strong> 维，取最近 10 帧，共 <strong>930</strong> 维。G1 机器人有 29 个关节，所以动作也是 29 维（第 1 章的设定值）。</p>
 <p>只看得到一部分状态（比如看不到地面摩擦、看不到自己的绝对位置），所以严格说是 <strong>POMDP</strong>；用 10 帧历史来补。</p>
 <p><strong>一句话</strong>：策略只用真机拿得到的本体感知，10 帧历史补上看不见的部分。</p>
+<blockquote>
+<p>在模型接线图里看真实配置：<a href="https://wikieden.github.io/ai-books/io-board/?m=sonic&amp;n=g_prop">SONIC 的本体历史</a> 和这张表是同一套拆法（5 项 × 10 帧 = 930 维），每项点开能看到逐维含义和训练时加的噪声。</p>
+</blockquote>
 <h3 id="2026-11-20_1">第二步：目标：要模仿的那段动作（2026-11-20）</h3>
 <p><strong>类比：跟着舞蹈老师跳。</strong> 你不只看老师现在的姿势，还会瞄一眼他接下来要做什么。</p>
 <p>目标 <span class="arithmatex">\(g_t\)</span> 从参考动作（动捕数据重定向到 G1 上）里读：SuperMimic 用<strong>未来 K = 10 帧</strong>参考姿态（原文 L689；BeyondMimic 只用当前 1 帧）。策略的输入是「观测 + 目标」，输出是 29 个关节的设定值：<span class="arithmatex">\(a_t = \pi_\theta(o_t, g_t)\)</span>。</p>
@@ -300,6 +303,9 @@ jupyter lab ch02_tracking_mdp.ipynb</code></pre><p>也可以下载后直接用 V
 <p>所以 0.8 大约对应 <strong>78°</strong>（原文原话：0.8 at about 78°）。</p>
 <p>终止的作用：一旦终止，后面的奖励全都拿不到。每步奖励都是正的（核 ≥ 0），所以「活得越久分越多」，策略自然学会别摔。</p>
 <p><strong>一句话</strong>：偏太远、倒太狠就结束，后面的正奖励全没了，这就是「别摔」的信号。</p>
+<blockquote>
+<p>奖励和终止在模型接线图里逐项拆成了卡片：<a href="https://wikieden.github.io/ai-books/io-board/?m=beyondmimic&amp;n=g_rew">BeyondMimic 的奖励</a>（每项带权重、σ 和公式）、<a href="https://wikieden.github.io/ai-books/io-board/?m=beyondmimic&amp;n=g_term">BeyondMimic 的终止条件</a>（0.25 m 和 0.8 两个阈值就在这里）。</p>
+</blockquote>
 <h3 id="_2">动画演示：奖励核的形状</h3>
 <p><img alt="exp 奖励核：误差越大得分越少，但不会变负" src="../animations/02-reward-kernel.gif" /></p>
 <p>可交互版：<a href="../animations/02-reward-kernel.html">animations/02-reward-kernel.html</a>（滑块：σ、误差 e）。</p>
