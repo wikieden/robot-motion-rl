@@ -1,6 +1,22 @@
 <!doctype html>
-<html lang="zh"><head><link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/animations/13-lipm-zmp.html"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>线性倒立摆</title><link rel="stylesheet" href="anim.css"></head>
+<html lang="zh"><head><meta name="description" content="线性倒立摆与 ZMP：双足机器人为什么要不停地迈步：《机器人运控与强化学习》第 13 章 · 线性倒立摆与 ZMP：双足机器人为什么要不停地迈步的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/animations/13-lipm-zmp.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="线性倒立摆与 ZMP：双足机器人为什么要不停地迈步 · 机器人运控与强化学习">
+<meta property="og:description" content="线性倒立摆与 ZMP：双足机器人为什么要不停地迈步：《机器人运控与强化学习》第 13 章 · 线性倒立摆与 ZMP：双足机器人为什么要不停地迈步的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<meta property="og:url" content="https://wikieden.github.io/robot-motion-rl/animations/13-lipm-zmp.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="线性倒立摆与 ZMP：双足机器人为什么要不停地迈步 · 机器人运控与强化学习">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta name="twitter:title" content="线性倒立摆与 ZMP：双足机器人为什么要不停地迈步 · 机器人运控与强化学习">
+<meta name="twitter:description" content="线性倒立摆与 ZMP：双足机器人为什么要不停地迈步：《机器人运控与强化学习》第 13 章 · 线性倒立摆与 ZMP：双足机器人为什么要不停地迈步的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"线性倒立摆与 ZMP：双足机器人为什么要不停地迈步","url":"https://wikieden.github.io/robot-motion-rl/animations/13-lipm-zmp.html","description":"线性倒立摆与 ZMP：双足机器人为什么要不停地迈步：《机器人运控与强化学习》第 13 章 · 线性倒立摆与 ZMP：双足机器人为什么要不停地迈步的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。","learningResourceType":"interactive simulation","inLanguage":"zh-CN","isPartOf":{"@id":"https://wikieden.github.io/robot-motion-rl/#book"},"author":{"@id":"https://wikieden.github.io/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"机器人运控与强化学习","item":"https://wikieden.github.io/robot-motion-rl/"},{"@type":"ListItem","position":3,"name":"动画","item":"https://wikieden.github.io/robot-motion-rl/animations/"},{"@type":"ListItem","position":4,"name":"线性倒立摆与 ZMP：双足机器人为什么要不停地迈步"}]}]}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>线性倒立摆与 ZMP：双足机器人为什么要不停地迈步 · 机器人运控与强化学习</title><link rel="stylesheet" href="anim.css"></head>
 <body><main>
 <h1>第 13 章 · 线性倒立摆：离开 ZMP 就按 cosh 发散，踩在捕获点上就停住</h1>
 <p class="sub">配套讲义：<a href="../lessons/13-lipm-zmp.html">第 13 章 · 线性倒立摆与 ZMP：双足机器人为什么要不停地迈步</a> 第二至四步。质心高 0.8 m（ω = 3.5），初速 0.5 m/s 往前，数字是编的。<br>缩写：ZMP = Zero Moment Point（零 / 力矩 / 点）；LIPM = Linear Inverted Pendulum Model（线性 / 倒立摆 / 模型）；ω：√(g / 质心高度)；ξ：捕获点 = 位置 + 速度 / ω。</p>

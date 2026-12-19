@@ -1,6 +1,22 @@
 <!doctype html>
-<html lang="zh"><head><link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/animations/06-grpo-vs-ppo-credit.html"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>整条打分 vs 逐步打分</title><link rel="stylesheet" href="anim.css"></head>
+<html lang="zh"><head><meta name="description" content="整条打分 vs 逐步打分 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分：《机器人运控与强化学习》第 6 章 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/animations/06-grpo-vs-ppo-credit.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="整条打分 vs 逐步打分 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分 · 机器人运控与强化学习">
+<meta property="og:description" content="整条打分 vs 逐步打分 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分：《机器人运控与强化学习》第 6 章 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<meta property="og:url" content="https://wikieden.github.io/robot-motion-rl/animations/06-grpo-vs-ppo-credit.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="整条打分 vs 逐步打分 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分 · 机器人运控与强化学习">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta name="twitter:title" content="整条打分 vs 逐步打分 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分 · 机器人运控与强化学习">
+<meta name="twitter:description" content="整条打分 vs 逐步打分 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分：《机器人运控与强化学习》第 6 章 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"整条打分 vs 逐步打分 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分","url":"https://wikieden.github.io/robot-motion-rl/animations/06-grpo-vs-ppo-credit.html","description":"整条打分 vs 逐步打分 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分：《机器人运控与强化学习》第 6 章 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。","learningResourceType":"interactive simulation","inLanguage":"zh-CN","isPartOf":{"@id":"https://wikieden.github.io/robot-motion-rl/#book"},"author":{"@id":"https://wikieden.github.io/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"机器人运控与强化学习","item":"https://wikieden.github.io/robot-motion-rl/"},{"@type":"ListItem","position":3,"name":"动画","item":"https://wikieden.github.io/robot-motion-rl/animations/"},{"@type":"ListItem","position":4,"name":"整条打分 vs 逐步打分 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分"}]}]}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>整条打分 vs 逐步打分 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分 · 机器人运控与强化学习</title><link rel="stylesheet" href="anim.css"></head>
 <body><main>
 <h1>第 6 章 · 信用分配 credit assignment：GRPO 整条打分 vs PPO 逐步打分</h1>
 <p class="sub">配套讲义：<a href="../lessons/06-grpo-credit.html">第 6 章 · GRPO 为什么不适合底层运控：整条打分 vs 逐步打分</a>；另见运控调研 第 3.2 节。GRPO 的 advantage 公式见 <code>deepseekmath-grpo-2402.03300.txt</code> 第 1049 行，GAE 见 <code>gae-1506.02438.txt</code>。机器人和 critic 都是<strong>示意</strong>：critic 假设是「理想的」，直接知道哪一步已经注定会摔。<br>缩写：GRPO = Group Relative Policy Optimization（组 / 相对 / 策略 / 优化）；PPO = Proximal Policy Optimization（近端 / 策略 / 优化）；GAE = Generalized Advantage Estimation（广义 / 优势 / 估计）。advantage（优势）= 这一步比「平常」好多少，正数鼓励、负数惩罚。</p>

@@ -1,6 +1,22 @@
 <!doctype html>
-<html lang="zh"><head><link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/animations/03-gauss-ratio.html"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>高斯策略的比率</title><link rel="stylesheet" href="anim.css"></head>
+<html lang="zh"><head><meta name="description" content="高斯策略的比率 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率：《机器人运控与强化学习》第 3 章 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/animations/03-gauss-ratio.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="高斯策略的比率 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率 · 机器人运控与强化学习">
+<meta property="og:description" content="高斯策略的比率 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率：《机器人运控与强化学习》第 3 章 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<meta property="og:url" content="https://wikieden.github.io/robot-motion-rl/animations/03-gauss-ratio.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="高斯策略的比率 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率 · 机器人运控与强化学习">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta name="twitter:title" content="高斯策略的比率 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率 · 机器人运控与强化学习">
+<meta name="twitter:description" content="高斯策略的比率 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率：《机器人运控与强化学习》第 3 章 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"高斯策略的比率 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率","url":"https://wikieden.github.io/robot-motion-rl/animations/03-gauss-ratio.html","description":"高斯策略的比率 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率：《机器人运控与强化学习》第 3 章 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。","learningResourceType":"interactive simulation","inLanguage":"zh-CN","isPartOf":{"@id":"https://wikieden.github.io/robot-motion-rl/#book"},"author":{"@id":"https://wikieden.github.io/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"机器人运控与强化学习","item":"https://wikieden.github.io/robot-motion-rl/"},{"@type":"ListItem","position":3,"name":"动画","item":"https://wikieden.github.io/robot-motion-rl/animations/"},{"@type":"ListItem","position":4,"name":"高斯策略的比率 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率"}]}]}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高斯策略的比率 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率 · 机器人运控与强化学习</title><link rel="stylesheet" href="anim.css"></head>
 <body><main>
 <h1>第 3 章 · 高斯策略的比率 r 与 PPO 剪裁</h1>
 <p class="sub">配套讲义：<a href="../lessons/03-ppo-recipe.html">第 3 章 · 运控里的 PPO 配方：高斯策略、几千个环境、按 KL 调学习率</a> 第一、二步。旧策略 μ = 0.2、σ = 0.5，样本 a = 0.7，都是讲义里的数。<br>缩写：PPO = Proximal Policy Optimization（近端 / 策略 / 优化）；μ（mu）、σ（sigma）：高斯的均值、标准差；r = π_新(a) / π_旧(a)：比率；A：优势；ε = 0.2：剪裁范围。</p>

@@ -1,6 +1,22 @@
 <!doctype html>
-<html lang="zh"><head><link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/animations/04-domain-rand.html"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>域随机化</title><link rel="stylesheet" href="anim.css"></head>
+<html lang="zh"><head><meta name="description" content="域随机化 · 从仿真到真机：域随机化、特权信息与 teacher-student：《机器人运控与强化学习》第 4 章 · 从仿真到真机：域随机化、特权信息与 teacher-student的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/animations/04-domain-rand.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="域随机化 · 从仿真到真机：域随机化、特权信息与 teacher-student · 机器人运控与强化学习">
+<meta property="og:description" content="域随机化 · 从仿真到真机：域随机化、特权信息与 teacher-student：《机器人运控与强化学习》第 4 章 · 从仿真到真机：域随机化、特权信息与 teacher-student的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<meta property="og:url" content="https://wikieden.github.io/robot-motion-rl/animations/04-domain-rand.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="域随机化 · 从仿真到真机：域随机化、特权信息与 teacher-student · 机器人运控与强化学习">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta name="twitter:title" content="域随机化 · 从仿真到真机：域随机化、特权信息与 teacher-student · 机器人运控与强化学习">
+<meta name="twitter:description" content="域随机化 · 从仿真到真机：域随机化、特权信息与 teacher-student：《机器人运控与强化学习》第 4 章 · 从仿真到真机：域随机化、特权信息与 teacher-student的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"域随机化 · 从仿真到真机：域随机化、特权信息与 teacher-student","url":"https://wikieden.github.io/robot-motion-rl/animations/04-domain-rand.html","description":"域随机化 · 从仿真到真机：域随机化、特权信息与 teacher-student：《机器人运控与强化学习》第 4 章 · 从仿真到真机：域随机化、特权信息与 teacher-student的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。","learningResourceType":"interactive simulation","inLanguage":"zh-CN","isPartOf":{"@id":"https://wikieden.github.io/robot-motion-rl/#book"},"author":{"@id":"https://wikieden.github.io/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"机器人运控与强化学习","item":"https://wikieden.github.io/robot-motion-rl/"},{"@type":"ListItem","position":3,"name":"动画","item":"https://wikieden.github.io/robot-motion-rl/animations/"},{"@type":"ListItem","position":4,"name":"域随机化 · 从仿真到真机：域随机化、特权信息与 teacher-student"}]}]}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>域随机化 · 从仿真到真机：域随机化、特权信息与 teacher-student · 机器人运控与强化学习</title><link rel="stylesheet" href="anim.css"></head>
 <body><main>
 <h1>第 4 章 · 域随机化：换地面时三种策略的奖励</h1>
 <p class="sub">配套讲义：<a href="../lessons/04-sim2real.html">第 4 章 · 从仿真到真机：域随机化、特权信息与 teacher-student</a> 第一至三步。玩具任务是编的：推箱子，效果 = a·μ，想让效果等于 1，奖励 = −(a·μ − 1)²。摩擦范围 U[0.3, 1.2] 取自 SuperMimic 表 A.3。<br>缩写：DR = Domain Randomization（域 / 随机化）；μ（mu）：摩擦系数；teacher：能看到真实 μ 的策略（特权信息）。</p>

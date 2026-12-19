@@ -1,6 +1,22 @@
 <!doctype html>
-<html lang="zh"><head><link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/animations/17-shac.html"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>硬接触与平滑接触</title><link rel="stylesheet" href="anim.css"></head>
+<html lang="zh"><head><meta name="description" content="硬接触与平滑接触 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的：《机器人运控与强化学习》第 17 章 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<link rel="canonical" href="https://wikieden.github.io/robot-motion-rl/animations/17-shac.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="硬接触与平滑接触 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的 · 机器人运控与强化学习">
+<meta property="og:description" content="硬接触与平滑接触 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的：《机器人运控与强化学习》第 17 章 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<meta property="og:url" content="https://wikieden.github.io/robot-motion-rl/animations/17-shac.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="硬接触与平滑接触 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的 · 机器人运控与强化学习">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/robot-motion-rl/og.png">
+<meta name="twitter:title" content="硬接触与平滑接触 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的 · 机器人运控与强化学习">
+<meta name="twitter:description" content="硬接触与平滑接触 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的：《机器人运控与强化学习》第 17 章 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"硬接触与平滑接触 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的","url":"https://wikieden.github.io/robot-motion-rl/animations/17-shac.html","description":"硬接触与平滑接触 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的：《机器人运控与强化学习》第 17 章 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。","learningResourceType":"interactive simulation","inLanguage":"zh-CN","isPartOf":{"@id":"https://wikieden.github.io/robot-motion-rl/#book"},"author":{"@id":"https://wikieden.github.io/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"机器人运控与强化学习","item":"https://wikieden.github.io/robot-motion-rl/"},{"@type":"ListItem","position":3,"name":"动画","item":"https://wikieden.github.io/robot-motion-rl/animations/"},{"@type":"ListItem","position":4,"name":"硬接触与平滑接触 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的"}]}]}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>硬接触与平滑接触 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的 · 机器人运控与强化学习</title><link rel="stylesheet" href="anim.css"></head>
 <body><main>
 <h1>第 17 章 · 接触的导数：硬接触在触地处跳变，平滑接触连续</h1>
 <p class="sub">配套讲义：<a href="../lessons/17-shac.html">第 17 章 · 可微仿真与 SHAC：SuperMimic 之前，解析梯度是怎么来的</a> 第二步。刚度 k = 1000 N/m、β = 0.01，和讲义的表一致。<br>缩写：SHAC = Short-Horizon Actor-Critic（短视野 / 演员-评论家）；z：脚离地高度（负数 = 陷进地面）；β：平滑程度；softplus：log(1 + eˣ)；df/dz：力对高度的导数（策略的梯度要经过它）。</p>
